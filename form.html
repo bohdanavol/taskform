@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форми в HTML та їх стилізація</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form action="#" method="post"> 
+        <h1>Заповніть форму реєстрації</h1>
+        <label for="name">Ім'я</label>
+        <input type="text" id="name" name="user_name" required autocomplete="name">
+
+        <label for="email">Електронна пошта</label>
+        <input type="email" id="email" name="user_email" required autocomplete="email">
+
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="user_password" required minlength="4" maxlength="12"
+            autocomplete="new-password">
+
+        <label for="confirm_password">Підтвердьте пароль</label>
+        <input type="password" id="confirm_password" name="confirm_password" required minlength="4" maxlength="12"
+            autocomplete="new-password">
+        <span id="error-message" aria-live="polite"></span>
+
+        <fieldset>
+            <legend>Стать</legend>
+            <label><input type="radio" name="gender" value="male">Чоловік</label>
+            <label><input type="radio" name="gender" value="female">Жінка</label>
+            <label><input type="radio" name="gender" value="other">Інше</label>
+        </fieldset>
+
+        <label for="country">Країна:</label>
+        <select id="country" name="user_country">
+            <option value="" disabled selected>Оберіть країну</option>
+            <option value="ukraine">Україна</option>
+            <option value="usa">США</option>
+            <option value="canada">Канада</option>
+            <option value="germany">Німеччина</option>
+            <option value="france">Франція</option>
+            <option value="italy">Італія</option>
+            <option value="spain">Іспанія</option>
+            <option value="poland">Польща</option>
+            <option value="uk">Велика Британія</option>
+            <option value="japan">Японія</option>
+            <option value="china">Китай</option>
+            <option value="india">Індія</option>
+            <option value="brazil">Бразилія</option>
+            <option value="australia">Австралія</option>
+            <option value="mexico">Мексика</option>
+        </select>
+
+        <label for="comment">Коментар:</label>
+        <textarea id="comment" name="user_comment" rows="4" cols="50"></textarea>
+
+        <label>
+            <input type="checkbox" name="terms" required>
+            Я погоджуюсь з <a href="https://policies.google.com/terms?hl=uk" target="_blank">умовами використання</a>
+        </label>
+
+        <input type="submit" value="Зареєструватися">
+
+    </form>
+</body>
+
+</html>
